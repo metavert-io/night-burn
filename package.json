@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@dimforge/rapier3d-simd-compat": "0.21.0",
-    "daedala": "github:metavert-io/daedala",
+    "daedala": "github:metavert-io/daedala#v0.1.1",
     "three": "0.187.0"
   },
   "devDependencies": {
