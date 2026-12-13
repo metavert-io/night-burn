@@ -1,0 +1,42 @@
+{
+  "name": "night-burn",
+  "title": "Night Burn",
+  "description": "A conifer forest on a mountain slope before, during and after a wildfire at night: trees, fire, smoke, embers and the years of regrowth simulated with Daedala and shown live in three.js WebGPU.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "A crown fire running up a forested slope at night, its smoke lit orange from below under a full moon."
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "bake",
+      "run": "node --import ./tools/register.mjs bake.mjs",
+      "outputs": [
+        "web/public/data/*.bin",
+        "web/public/data/manifest.json"
+      ],
+      "scenes": [
+        "scenes/trees.ts",
+        "scenes/forest.ts",
+        "scenes/valley.ts"
+      ],
+      "doc": "Grows every tree variant, then the valley and the forest placed on it: the page's packs and manifest."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "params": "daedala.params.json",
+  "page": {
+    "dev": "http://127.0.0.1:5173/",
+    "preview": "http://127.0.0.1:4173/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "shot": "node tools/shot.mjs <url> <out.png>"
+  },
+  "daedala": ">=0.1.0"
+}

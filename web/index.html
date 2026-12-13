@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Night Burn</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="top"></div>
+  <div id="hud"><div class="k">Daedala → three.js WebGPU · fire, forest and the years after, simulated live</div><div class="t">Night Burn</div>
+    <div class="s" id="hint"></div><div class="st" id="status"></div></div>
+  <div id="panel"></div>
+  <div id="caption"><div class="k" id="cap-k"></div><div class="t" id="cap-t"></div></div>
+  <div id="err"></div>
+  <div id="start">
+    <div class="k">Daedala · three.js WebGPU</div>
+    <div class="t">Night Burn</div>
+    <div class="s">A conifer forest on a mountain slope at the end of a summer's day. A dead snag, a storm, a dry wind. Everything you see is
+      grown and simulated in your browser: the trees, the creek, the fire as it spreads, torches and runs, and the years it takes the
+      forest to come back. Turn your sound on.</div>
+    <div id="bar"><div id="fill"></div></div><div id="load">Starting…</div>
+    <div class="row main"><button id="go-tour" disabled>Watch it happen <span>about three minutes</span></button></div>
+    <div class="row"><button id="go-forest" class="alt" disabled>The forest<span>walk it at evening</span></button>
+      <button id="go-burn" class="alt" disabled>The burn<span>start a fire, steer it</span></button>
+      <button id="go-after" class="alt" disabled>After<span>the years after</span></button></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
