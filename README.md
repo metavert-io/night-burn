@@ -4,7 +4,7 @@
 
 A conifer forest on a mountain slope, a wildfire through it at night, and the years after, made with [Daedala](https://github.com/metavert-io/daedala) and shown live in three.js WebGPU. Daedala grows the forest (every tree from a species preset, with its fuel by size class) and the valley, and checks them; in the page its solvers run the fire's spread over the ground, the flames and smoke as a fluid, the lightning, the creek, the embers, the air tanker's load, the birds, and the ecology that brings the burn back. The place is invented.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/27aced87-fef1-4e6f-ad98-a38dfab5a827
 
 There are three ways in, and a tour of under two minutes through all three:
 
